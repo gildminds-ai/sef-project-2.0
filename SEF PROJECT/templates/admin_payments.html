@@ -1,0 +1,15 @@
+<h1>All Payments</h1>
+
+{% for item in data %}
+    <p>ID: {{ item[0] }}</p>
+    <p>User: {{ item[1] }}</p>
+    <p>Amount: {{ item[2] }}</p>
+    <p>Status: {{ item[4] }}</p>
+
+    <img src="/static/uploads/{{ item[3] }}" width="200"><br>
+
+    <a href="/approve/{{ item[0] }}">Approve</a> |
+    <a href="/reject/{{ item[0] }}">Reject</a>
+
+    <hr>
+{% endfor %}

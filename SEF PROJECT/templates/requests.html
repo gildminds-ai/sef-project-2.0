@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Requests</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+<h1>All Requests</h1>
+
+{% for item in data %}
+    <p>Name: {{ item[0] }}</p>
+    <p>Problem: {{ item[1] }}</p>
+    <p>Amount: {{ item[2] }}</p>
+    <p>Priority: {{ item[3] }}</p>
+    <hr>
+{% endfor %}
+
+<a href="/">Back</a>
+
+</body>
+</html>

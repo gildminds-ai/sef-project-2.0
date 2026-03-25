@@ -1,0 +1,9 @@
+<h2>My Payments</h2>
+
+{% for item in data %}
+    <p>Amount: {{ item[0] }}</p>
+    <p>Status: {{ item[1] }}</p>
+    <hr>
+{% endfor %}
+
+<a href="/">Back</a>

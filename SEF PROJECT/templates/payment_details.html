@@ -1,0 +1,13 @@
+<h2>Pay to Admin</h2>
+
+<p><b>This number belongs to ADMIN</b></p>
+<p>Phone: 9876543210</p>
+
+<img src="/static/qr.png" width="200"><br><br>
+
+<p>Amount: {{ amount }}</p>
+
+<form action="/payment_submit" method="post" enctype="multipart/form-data">
+    Upload Screenshot: <input type="file" name="screenshot" required><br><br>
+    <button>Submit Payment Proof</button>
+</form>
